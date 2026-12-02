@@ -1,7 +1,7 @@
 Нативный загрузчик видео и аудио для Windows (Rust + Tauri, yt-dlp + ffmpeg). Написано с помощью ии.
 Возможности
 
-Поддерживается более 1000 платформ благодаря yt-dlp (полный список), включая:
+Поддерживается более 1000 платформ благодаря yt-dlp (полный список:https://github.com/yt-dlp/yt-dlp/blob/master/supportedsites.md), включая:
 
     YouTube (видео и Shorts)
 
